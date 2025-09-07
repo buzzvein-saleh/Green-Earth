@@ -1,0 +1,14 @@
+1) Difference between var, let, and const:
+var is the old way to declare variables in JavaScript. It is function-scoped, which means it can sometimes behave unpredictably if used inside blocks, and it can be redeclared. let is block-scoped, safer, and cannot be redeclared within the same scope, making it more reliable for modern code. const is also block-scoped, but once assigned, its value cannot be changed. In practice, you use let for variables that will change and const for values that stay constant, while var is mostly kept for legacy code.
+
+2) Difference between map(), forEach(), and filter():
+forEach() goes through each element of an array and lets you perform actions, but it doesn’t return a new array. map() also loops through each element but returns a new array with the results of a transformation you define. filter() loops and creates a new array containing only the elements that pass a certain test. So, if you want to change each element, use map(), if you want a subset, use filter(), and if you just need to do something for each item without creating a new array, use forEach(). Each has its own purpose, and choosing the right one makes your code cleaner.
+
+3) Arrow functions in ES6:
+Arrow functions are a concise way to write functions introduced in ES6. Instead of writing function add(a, b) { return a + b; }, you can write const add = (a, b) => a + b;. They don’t have their own this, which makes them really useful for callbacks and keeping the scope of this consistent. Arrow functions help make code shorter and easier to read, but they shouldn’t be used for object methods that rely on this. Overall, they are a modern, cleaner alternative to traditional function syntax.
+
+4) Destructuring assignment in ES6:
+Destructuring assignment lets you pull values out of arrays or objects and assign them to variables in a single step. For example, you can write const [a, b] = [1, 2] for arrays or const {name, age} = person for objects. It can also handle default values if something is missing and even nested objects, like const {address: {city}} = person. This feature makes your code shorter and avoids repeating expressions like person.name multiple times. It’s especially handy when dealing with complex data structures.
+
+5) Template literals in ES6 vs string concatenation:
+Template literals use backticks instead of quotes and let you embed variables directly into a string with ${variable}. For example, `Hello, ${name}!` is much cleaner than "Hello, " + name + "!". They also allow multi-line strings without needing \n, which makes code more readable. Template literals are easier to maintain, especially when building strings with multiple variables or complex content. Compared to old string concatenation, they make your code look cleaner and more natural.
